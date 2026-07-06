@@ -161,3 +161,7 @@ cmake --build .
 - The Magi-Zone bridge requires `node` to be available on `PATH`.
 - `QNT-Blue` is a conceptual/demonstration codebase; quantum acceleration depends on target hardware and drivers.
 - `royalice` requires a .NET 8 SDK; real LLM calls require valid API keys.
+
+
+further elavation requires quantum energy service
+
